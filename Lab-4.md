@@ -112,3 +112,4 @@ plt.show()
 ```
 the graph is
 ![Untitled](https://github.com/user-attachments/assets/81f6a7e1-818f-4b7a-b412-f2a54041dbc1)
+An interesting thing that we find out from this graph is that as the angle increases, the distance that the object can travel in the x-direction will decrease.  But under the model without air resistance, the angle that the object can travel the maximum distance is 45 degree.
