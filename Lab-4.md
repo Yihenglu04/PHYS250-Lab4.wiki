@@ -70,7 +70,7 @@ def calculate(x0, y0, v0x, v0y, dt):
   return x, y, vx, vy, t
 ```
 As we have determined all the values we needed, we can start to plot a graph that shows the projectile
-'''python
+```python
 plt.plot(x, y)
 plt.xlabel('x (m)')
 plt.ylabel('y (m)')
