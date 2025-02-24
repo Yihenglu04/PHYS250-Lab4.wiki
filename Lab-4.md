@@ -82,4 +82,33 @@ plt.ylabel('Vy (m/s)')
 plt.title("Projectile Motion Velocity")
 plt.show()
 ```
-the plot looks like
+the plot looks like:
+![Untitled](https://github.com/user-attachments/assets/5087f1c5-319a-4b5b-889b-5ebb0ecf860d)
+![Untitled](https://github.com/user-attachments/assets/80123ae7-9183-44c3-807b-904ed4da3de4)
+Further more, we can see how the initial angle affects the travel of the project
+```python
+ m = 100
+r = 0.6
+g = -9.8
+
+theta0_deg = np.arange(15,90,15)
+v0 = 700
+theta0 = np.radians(theta0_deg)
+y0 = 100
+x0 = 0
+dt = 0.01
+
+for i in range(len(theta0_deg)):
+    v0x_i = v0 * np.cos(np.radians(theta0_deg[i]))
+    v0y_i = v0 * np.sin(np.radians(theta0_deg[i]))
+    x, y, vx, vy, t = calculate(x0, y0, v0x_i, v0y_i, dt)
+    plt.plot(x, y, label=f'{theta0_deg[i]} degrees')
+
+plt.xlabel('x (m)')
+plt.ylabel('y (m)')
+plt.title('Projectile Motion')
+plt.legend() # Add a legend to distinguish trajectories
+plt.show()
+```
+the graph is
+![Untitled](https://github.com/user-attachments/assets/81f6a7e1-818f-4b7a-b412-f2a54041dbc1)
